@@ -1,0 +1,15 @@
+# Build output produced by CI / local publish runs
+_site/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only uploads (the live site's media library lives in assets/img/p)
+assets/img/uploads/
